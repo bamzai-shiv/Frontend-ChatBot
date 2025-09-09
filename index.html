@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CCS AI Chat</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <button class="sidebar-toggle" id="sidebarToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+          
+        </div>
+
+        <a href="#" class="menu-item active" data-page="home">
+          <div class="menu"><i class="fas fa-home" style="color: white;"></i></div>
+          <div class="menu-text" style="color: white;">Home</div>
+        </a>
+        <div class="sidebar-footer">
+          <a href="help.html" class="menu-item" data-page="help">
+            <div class="menu-icon"><i class="fas fa-question-circle"></i></div>
+            <div class="menu-text">Help</div>
+          </a>
+          <a href="#" class="menu-item" data-page="settings">
+            <div class="dropdown-item" id="toggleThemeBtn">
+              <i class="fas fa-sun"></i>
+              <span>Dark Mode</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <div class="header">
+          <div class="mobile-menu-toggle" id="mobileMenuToggle">
+            <i class="fas fa-bars"></i>
+          </div>
+          <div class="logo-text">
+            <img
+              src="Assets/Images/LOGO.png"
+              style="width: 100px; height: auto"
+            />
+          </div>
+          <div class="header-title">AI Chat</div>
+          <div class="header-actions">
+          </div>
+        </div>
+
+        <div class="content-area">
+          <div class="chat-container">
+            <div class="messages-container" id="messagesContainer">
+              <div class="welcome-screen" id="welcomeScreen">
+                <h1 class="welcome-title">What can I help you with?</h1>
+                <p class="welcome-text"></p>
+              </div>
+            </div>
+
+            <div class="input-container">
+              <input
+                type="text"
+                id="messageInput"
+                class="message-input"
+                placeholder="Message"
+              />
+              <button class="send-button" id="sendButton">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay for Mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
